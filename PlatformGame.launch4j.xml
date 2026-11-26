@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>PlatformGame.jar</jar>
+  <outfile>PlatformGame.exe</outfile>
+  <errTitle>Platform Game</errTitle>
+  <jre>
+    <minVersion>21</minVersion>
+  </jre>
+</launch4jConfig>
